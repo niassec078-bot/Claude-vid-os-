@@ -1,0 +1,4 @@
+node_modules/
+snaps/
+cover/frame/
+tools/__pycache__/
