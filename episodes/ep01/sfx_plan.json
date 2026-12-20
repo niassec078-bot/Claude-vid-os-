@@ -1,0 +1,77 @@
+[
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 0.15
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 0.57
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 2.378
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_a",
+  "at": 2.95
+ },
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 13.57
+ },
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 28.48
+ },
+ {
+  "what": "camera cut",
+  "sfx": "whoosh_b",
+  "at": 34.15
+ },
+ {
+  "what": "camera cut",
+  "sfx": "whoosh_a",
+  "at": 38.35
+ },
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 38.78
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 44.462
+ },
+ {
+  "what": "camera cut",
+  "sfx": "whoosh_b",
+  "at": 47.95
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 56.396
+ },
+ {
+  "what": "click Subscribe",
+  "sfx": "click",
+  "at": 57.75
+ },
+ {
+  "what": "click bell",
+  "sfx": "click",
+  "at": 58.4
+ },
+ {
+  "what": "bell",
+  "sfx": "bell",
+  "at": 58.44
+ }
+]
