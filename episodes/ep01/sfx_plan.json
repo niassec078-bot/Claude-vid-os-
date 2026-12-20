@@ -1,0 +1,92 @@
+[
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 0.15,
+  "mute": true
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 0.57,
+  "mute": true
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 2.378,
+  "mute": true
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_a",
+  "at": 2.95,
+  "mute": true
+ },
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 13.57,
+  "mute": true
+ },
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 28.48,
+  "mute": true
+ },
+ {
+  "what": "camera cut",
+  "sfx": "whoosh_b",
+  "at": 34.15,
+  "mute": true
+ },
+ {
+  "what": "camera cut",
+  "sfx": "whoosh_a",
+  "at": 38.35,
+  "mute": true
+ },
+ {
+  "what": "tag CANCELO",
+  "sfx": "pop",
+  "at": 38.78,
+  "mute": true
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 44.462,
+  "mute": true
+ },
+ {
+  "what": "camera cut",
+  "sfx": "whoosh_b",
+  "at": 47.95,
+  "mute": true
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 56.396,
+  "mute": true
+ },
+ {
+  "what": "click Subscribe",
+  "sfx": "click",
+  "at": 57.75,
+  "mute": true
+ },
+ {
+  "what": "click bell",
+  "sfx": "click",
+  "at": 58.4,
+  "mute": true
+ },
+ {
+  "what": "bell",
+  "sfx": "bell",
+  "at": 58.44,
+  "mute": true
+ }
+]

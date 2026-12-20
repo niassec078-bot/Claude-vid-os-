@@ -1,0 +1,623 @@
+{
+ "source": "src/source.mp4",
+ "interp": [
+  {
+   "file": "i_T0.mkv",
+   "start": 0.0
+  },
+  {
+   "file": "i_T1.mkv",
+   "start": 2.0
+  },
+  {
+   "file": "i_T2.mkv",
+   "start": 4.0
+  },
+  {
+   "file": "i_T3.mkv",
+   "start": 6.0
+  }
+ ],
+ "tracks": "tracks.json",
+ "handle": "@FOOTBALL7.63",
+ "voice": "voice.wav",
+ "words_file": "words.json",
+ "final_name": "FOOTBALL7.63_ep01_cancelo_real_sociedad.mp4",
+ "mask_rects": [
+  [
+   95,
+   50,
+   310,
+   172
+  ],
+  [
+   1612,
+   52,
+   1828,
+   112
+  ],
+  [
+   1580,
+   1000,
+   1855,
+   1040
+  ],
+  [
+   0,
+   878,
+   1920,
+   930
+  ]
+ ],
+ "tag_max": 1.3,
+ "edl": [
+  {
+   "from": 6.2,
+   "to": 7.8,
+   "speed": 0.5138
+  },
+  {
+   "from": 0.0,
+   "to": 3.6,
+   "speed": 0.3553
+  },
+  {
+   "freeze": 4.222
+  },
+  {
+   "from": 3.6,
+   "to": 4.8,
+   "speed": 0.3344
+  },
+  {
+   "freeze": 0.634
+  },
+  {
+   "from": 4.8,
+   "to": 5.7,
+   "speed": 0.1983
+  },
+  {
+   "freeze": 2.533
+  },
+  {
+   "from": 5.7,
+   "to": 5.8,
+   "speed": 0.237
+  },
+  {
+   "freeze": 1.689
+  },
+  {
+   "from": 5.8,
+   "to": 5.9,
+   "speed": 0.237
+  },
+  {
+   "freeze": 1.9
+  },
+  {
+   "from": 5.9,
+   "to": 6.12,
+   "speed": 0.1895
+  },
+  {
+   "freeze": 1.689
+  },
+  {
+   "freeze": 4.434
+  },
+  {
+   "from": 6.12,
+   "to": 6.22,
+   "speed": 0.237
+  },
+  {
+   "freeze": 1.478
+  },
+  {
+   "from": 6.22,
+   "to": 6.3,
+   "speed": 0.1896
+  },
+  {
+   "freeze": 1.53
+  },
+  {
+   "from": 6.3,
+   "to": 6.34,
+   "speed": 0.1896
+  },
+  {
+   "freeze": 1.795
+  },
+  {
+   "from": 6.34,
+   "to": 6.55,
+   "speed": 0.1895
+  },
+  {
+   "freeze": 1.531
+  },
+  {
+   "from": 6.55,
+   "to": 6.75,
+   "speed": 0.1896
+  },
+  {
+   "freeze": 0.581
+  },
+  {
+   "from": 6.75,
+   "to": 7.2,
+   "speed": 0.2187
+  },
+  {
+   "from": 7.2,
+   "to": 7.45,
+   "speed": 0.2367
+  },
+  {
+   "freeze": 1.478
+  },
+  {
+   "from": 7.45,
+   "to": 7.55,
+   "speed": 0.237
+  },
+  {
+   "freeze": 2.744
+  },
+  {
+   "from": 7.55,
+   "to": 8.25,
+   "speed": 0.2368
+  },
+  {
+   "freeze": 1.372
+  }
+ ],
+ "camera": [
+  {
+   "t": 0.0,
+   "follow": "canc",
+   "w": 640,
+   "band": 1250,
+   "dx": 60,
+   "body": 0.6
+  },
+  {
+   "t": 0.95,
+   "follow": "canc",
+   "w": 760,
+   "band": 1250,
+   "dx": 200,
+   "body": 0.6
+  },
+  {
+   "t": 2.006,
+   "x": 1550,
+   "y": 430,
+   "w": 780,
+   "band": 1250
+  },
+  {
+   "t": 3.061,
+   "x": 1560,
+   "y": 440,
+   "w": 760,
+   "band": 1250
+  },
+  {
+   "t": 3.114,
+   "follow": "comp",
+   "w": 760,
+   "band": 1250,
+   "dx": 120,
+   "body": 1.2,
+   "cut": true
+  },
+  {
+   "t": 9.5,
+   "follow": "comp",
+   "w": 760,
+   "band": 1250,
+   "dx": 60,
+   "body": 1.6
+  },
+  {
+   "t": 13.089,
+   "follow": "comp",
+   "w": 760,
+   "band": 1250,
+   "dx": 0,
+   "body": 1.4
+  },
+  {
+   "t": 14.039,
+   "follow": "canc",
+   "w": 620,
+   "band": 1250,
+   "dx": 40,
+   "body": 0.6
+  },
+  {
+   "t": 17.311,
+   "follow": "canc",
+   "w": 640,
+   "band": 1250,
+   "dx": 60,
+   "body": 0.6
+  },
+  {
+   "t": 18.156,
+   "follow": "comp",
+   "w": 760,
+   "band": 1250,
+   "dx": -60,
+   "body": 1.0
+  },
+  {
+   "t": 21.111,
+   "follow": "comp",
+   "w": 720,
+   "band": 1250,
+   "dx": -20,
+   "body": 1.0
+  },
+  {
+   "t": 26.178,
+   "follow": "comp",
+   "w": 720,
+   "band": 1250,
+   "dx": -40,
+   "body": 1.0
+  },
+  {
+   "t": 27.761,
+   "follow": "canc",
+   "w": 660,
+   "band": 1250,
+   "dx": 80,
+   "body": 0.6
+  },
+  {
+   "t": 30.506,
+   "follow": "canc",
+   "w": 640,
+   "band": 1250,
+   "dx": 30,
+   "body": 0.8
+  },
+  {
+   "t": 31.561,
+   "follow": "d21",
+   "w": 600,
+   "band": 1250,
+   "dx": 20,
+   "body": 0.3
+  },
+  {
+   "t": 35.783,
+   "follow": "d21",
+   "w": 600,
+   "band": 1250,
+   "dx": 20,
+   "body": 0.2
+  },
+  {
+   "t": 36.047,
+   "x": 720,
+   "y": 420,
+   "w": 1100,
+   "band": 1250,
+   "cut": true
+  },
+  {
+   "t": 40.428,
+   "x": 720,
+   "y": 420,
+   "w": 1100,
+   "band": 1250
+  },
+  {
+   "t": 40.481,
+   "follow": "canc",
+   "w": 620,
+   "band": 1250,
+   "dx": 60,
+   "body": 0.8,
+   "cut": true
+  },
+  {
+   "t": 44.333,
+   "follow": "canc",
+   "w": 620,
+   "band": 1250,
+   "dx": 80,
+   "body": 0.8
+  },
+  {
+   "t": 47.078,
+   "follow": "canc",
+   "w": 700,
+   "band": 1250,
+   "dx": 160,
+   "body": 0.6
+  },
+  {
+   "t": 48.978,
+   "follow": "canc",
+   "w": 760,
+   "band": 1250,
+   "dx": 250,
+   "body": 0.4
+  },
+  {
+   "t": 50.561,
+   "follow": "canc",
+   "w": 900,
+   "band": 1250,
+   "dx": 420,
+   "body": 0.4
+  },
+  {
+   "t": 50.614,
+   "x": 1520,
+   "y": 430,
+   "w": 760,
+   "band": 1250,
+   "cut": true
+  },
+  {
+   "t": 58.372,
+   "x": 1540,
+   "y": 440,
+   "w": 760,
+   "band": 1250
+  },
+  {
+   "t": 62.7,
+   "x": 1560,
+   "y": 450,
+   "w": 800,
+   "band": 1250
+  }
+ ],
+ "fx": [
+  {
+   "type": "tag",
+   "id": "canc",
+   "name": "CANCELO",
+   "pos": "RB",
+   "photo": "cancelo",
+   "club": "barca",
+   "color": "red",
+   "from": 0.106,
+   "to": 1.372
+  },
+  {
+   "type": "spotlight",
+   "id": "canc",
+   "from": 0.0,
+   "to": 1.267
+  },
+  {
+   "type": "flash",
+   "at": 0.158,
+   "dur": 1.0
+  },
+  {
+   "type": "flash",
+   "at": 2.111,
+   "dur": 0.9
+  },
+  {
+   "type": "marker",
+   "id": "comp",
+   "color": "red",
+   "from": 6.122,
+   "to": 13.089
+  },
+  {
+   "type": "chevrons",
+   "id": "comp",
+   "angle": 10,
+   "from": 6.333,
+   "to": 9.183
+  },
+  {
+   "type": "marker",
+   "id": "d22",
+   "color": "blue",
+   "from": 10.239,
+   "to": 13.089
+  },
+  {
+   "type": "marker",
+   "id": "d21",
+   "color": "blue",
+   "from": 11.083,
+   "to": 13.089
+  },
+  {
+   "type": "tag",
+   "id": "canc",
+   "name": "CANCELO",
+   "pos": "RB",
+   "photo": "cancelo",
+   "club": "barca",
+   "color": "red",
+   "from": 14.271,
+   "to": 17.417
+  },
+  {
+   "type": "spotlight",
+   "id": "canc",
+   "from": 14.144,
+   "to": 17.417
+  },
+  {
+   "type": "marker",
+   "id": "comp",
+   "color": "red",
+   "from": 17.522,
+   "to": 27.444
+  },
+  {
+   "type": "marker",
+   "id": "canc",
+   "color": "red",
+   "from": 17.522,
+   "to": 21.006
+  },
+  {
+   "type": "spotlight",
+   "id": "comp",
+   "from": 21.744,
+   "to": 27.444
+  },
+  {
+   "type": "chevrons",
+   "id": "comp",
+   "angle": 0,
+   "from": 21.85,
+   "to": 26.178
+  },
+  {
+   "type": "marker",
+   "id": "d22",
+   "color": "blue",
+   "from": 21.85,
+   "to": 27.444
+  },
+  {
+   "type": "marker",
+   "id": "canc",
+   "color": "red",
+   "from": 27.867,
+   "to": 29.978
+  },
+  {
+   "type": "chevrons",
+   "id": "canc",
+   "angle": -5,
+   "from": 27.867,
+   "to": 30.189
+  },
+  {
+   "type": "tag",
+   "id": "canc",
+   "name": "CANCELO",
+   "pos": "RB",
+   "photo": "cancelo",
+   "club": "barca",
+   "color": "red",
+   "from": 30.009,
+   "to": 31.667
+  },
+  {
+   "type": "marker",
+   "id": "d21",
+   "color": "blue",
+   "from": 31.139,
+   "to": 35.994
+  },
+  {
+   "type": "spotlight",
+   "id": "d21",
+   "from": 31.139,
+   "to": 35.783
+  },
+  {
+   "type": "zone",
+   "x": 510,
+   "y": 460,
+   "rx": 70,
+   "ry": 38,
+   "from": 33.356,
+   "to": 35.994
+  },
+  {
+   "type": "marker",
+   "id": "canc",
+   "color": "red",
+   "from": 36.1,
+   "to": 40.428
+  },
+  {
+   "type": "marker",
+   "id": "comp",
+   "color": "red",
+   "from": 36.1,
+   "to": 40.428
+  },
+  {
+   "type": "marker",
+   "id": "d21",
+   "color": "blue",
+   "from": 36.1,
+   "to": 40.428
+  },
+  {
+   "type": "marker",
+   "id": "d22",
+   "color": "blue",
+   "from": 36.1,
+   "to": 40.428
+  },
+  {
+   "type": "tag",
+   "id": "canc",
+   "name": "CANCELO",
+   "pos": "RB",
+   "photo": "cancelo",
+   "club": "barca",
+   "color": "red",
+   "from": 40.882,
+   "to": 42.539
+  },
+  {
+   "type": "spotlight",
+   "id": "canc",
+   "from": 40.533,
+   "to": 47.394
+  },
+  {
+   "type": "chevrons",
+   "id": "canc",
+   "angle": -10,
+   "from": 42.539,
+   "to": 44.228
+  },
+  {
+   "type": "marker",
+   "id": "canc",
+   "color": "red",
+   "from": 42.539,
+   "to": 48.872
+  },
+  {
+   "type": "marker",
+   "id": "d21",
+   "color": "blue",
+   "from": 44.544,
+   "to": 50.561
+  },
+  {
+   "type": "flash",
+   "at": 46.444,
+   "dur": 1.1
+  },
+  {
+   "type": "flash",
+   "at": 58.953,
+   "dur": 1.3
+  },
+  {
+   "type": "subscribe",
+   "at": 60.1,
+   "dur": 2.6
+  }
+ ]
+}
