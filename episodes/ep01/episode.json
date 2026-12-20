@@ -54,127 +54,127 @@
   {
    "from": 6.2,
    "to": 7.8,
-   "speed": 0.5424
+   "speed": 0.5138
   },
   {
    "from": 0.0,
    "to": 3.6,
-   "speed": 0.375
+   "speed": 0.3553
   },
   {
-   "freeze": 4.0
+   "freeze": 4.222
   },
   {
    "from": 3.6,
    "to": 4.8,
-   "speed": 0.3529
+   "speed": 0.3344
   },
   {
-   "freeze": 0.6
+   "freeze": 0.634
   },
   {
    "from": 4.8,
    "to": 5.7,
-   "speed": 0.2093
+   "speed": 0.1983
   },
   {
-   "freeze": 2.4
+   "freeze": 2.533
   },
   {
    "from": 5.7,
    "to": 5.8,
-   "speed": 0.25
+   "speed": 0.237
   },
   {
-   "freeze": 1.6
+   "freeze": 1.689
   },
   {
    "from": 5.8,
    "to": 5.9,
-   "speed": 0.25
+   "speed": 0.237
   },
   {
-   "freeze": 1.8
+   "freeze": 1.9
   },
   {
    "from": 5.9,
    "to": 6.12,
-   "speed": 0.2
+   "speed": 0.1895
   },
   {
-   "freeze": 1.6
+   "freeze": 1.689
   },
   {
-   "freeze": 4.2
+   "freeze": 4.434
   },
   {
    "from": 6.12,
    "to": 6.22,
-   "speed": 0.25
+   "speed": 0.237
   },
   {
-   "freeze": 1.4
+   "freeze": 1.478
   },
   {
    "from": 6.22,
    "to": 6.3,
-   "speed": 0.2
+   "speed": 0.1896
   },
   {
-   "freeze": 1.45
+   "freeze": 1.53
   },
   {
    "from": 6.3,
    "to": 6.34,
-   "speed": 0.2
+   "speed": 0.1896
   },
   {
-   "freeze": 1.7
+   "freeze": 1.795
   },
   {
    "from": 6.34,
    "to": 6.55,
-   "speed": 0.2
+   "speed": 0.1895
   },
   {
-   "freeze": 1.45
+   "freeze": 1.531
   },
   {
    "from": 6.55,
    "to": 6.75,
-   "speed": 0.2
+   "speed": 0.1896
   },
   {
-   "freeze": 0.55
+   "freeze": 0.581
   },
   {
    "from": 6.75,
    "to": 7.2,
-   "speed": 0.2308
+   "speed": 0.2187
   },
   {
    "from": 7.2,
    "to": 7.45,
-   "speed": 0.25
+   "speed": 0.2367
   },
   {
-   "freeze": 1.4
+   "freeze": 1.478
   },
   {
    "from": 7.45,
    "to": 7.55,
-   "speed": 0.25
+   "speed": 0.237
   },
   {
-   "freeze": 2.6
+   "freeze": 2.744
   },
   {
    "from": 7.55,
    "to": 8.25,
-   "speed": 0.25
+   "speed": 0.2368
   },
   {
-   "freeze": 1.3
+   "freeze": 1.372
   }
  ],
  "camera": [
@@ -187,7 +187,7 @@
    "body": 0.6
   },
   {
-   "t": 0.9,
+   "t": 0.95,
    "follow": "canc",
    "w": 760,
    "band": 1250,
@@ -195,21 +195,21 @@
    "body": 0.6
   },
   {
-   "t": 1.9,
+   "t": 2.006,
    "x": 1550,
    "y": 430,
    "w": 780,
    "band": 1250
   },
   {
-   "t": 2.9,
+   "t": 3.061,
    "x": 1560,
    "y": 440,
    "w": 760,
    "band": 1250
   },
   {
-   "t": 2.95,
+   "t": 3.114,
    "follow": "comp",
    "w": 760,
    "band": 1250,
@@ -218,7 +218,7 @@
    "cut": true
   },
   {
-   "t": 9.0,
+   "t": 9.5,
    "follow": "comp",
    "w": 760,
    "band": 1250,
@@ -226,7 +226,7 @@
    "body": 1.6
   },
   {
-   "t": 12.4,
+   "t": 13.089,
    "follow": "comp",
    "w": 760,
    "band": 1250,
@@ -234,7 +234,7 @@
    "body": 1.4
   },
   {
-   "t": 13.3,
+   "t": 14.039,
    "follow": "canc",
    "w": 620,
    "band": 1250,
@@ -242,7 +242,7 @@
    "body": 0.6
   },
   {
-   "t": 16.4,
+   "t": 17.311,
    "follow": "canc",
    "w": 640,
    "band": 1250,
@@ -250,7 +250,7 @@
    "body": 0.6
   },
   {
-   "t": 17.2,
+   "t": 18.156,
    "follow": "comp",
    "w": 760,
    "band": 1250,
@@ -258,7 +258,7 @@
    "body": 1.0
   },
   {
-   "t": 20.0,
+   "t": 21.111,
    "follow": "comp",
    "w": 720,
    "band": 1250,
@@ -266,7 +266,7 @@
    "body": 1.0
   },
   {
-   "t": 24.8,
+   "t": 26.178,
    "follow": "comp",
    "w": 720,
    "band": 1250,
@@ -274,7 +274,7 @@
    "body": 1.0
   },
   {
-   "t": 26.3,
+   "t": 27.761,
    "follow": "canc",
    "w": 660,
    "band": 1250,
@@ -282,7 +282,7 @@
    "body": 0.6
   },
   {
-   "t": 28.9,
+   "t": 30.506,
    "follow": "canc",
    "w": 640,
    "band": 1250,
@@ -290,7 +290,7 @@
    "body": 0.8
   },
   {
-   "t": 29.9,
+   "t": 31.561,
    "follow": "d21",
    "w": 600,
    "band": 1250,
@@ -298,7 +298,7 @@
    "body": 0.3
   },
   {
-   "t": 33.9,
+   "t": 35.783,
    "follow": "d21",
    "w": 600,
    "band": 1250,
@@ -306,7 +306,7 @@
    "body": 0.2
   },
   {
-   "t": 34.15,
+   "t": 36.047,
    "x": 720,
    "y": 420,
    "w": 1100,
@@ -314,14 +314,14 @@
    "cut": true
   },
   {
-   "t": 38.3,
+   "t": 40.428,
    "x": 720,
    "y": 420,
    "w": 1100,
    "band": 1250
   },
   {
-   "t": 38.35,
+   "t": 40.481,
    "follow": "canc",
    "w": 620,
    "band": 1250,
@@ -330,7 +330,7 @@
    "cut": true
   },
   {
-   "t": 42.0,
+   "t": 44.333,
    "follow": "canc",
    "w": 620,
    "band": 1250,
@@ -338,7 +338,7 @@
    "body": 0.8
   },
   {
-   "t": 44.6,
+   "t": 47.078,
    "follow": "canc",
    "w": 700,
    "band": 1250,
@@ -346,7 +346,7 @@
    "body": 0.6
   },
   {
-   "t": 46.4,
+   "t": 48.978,
    "follow": "canc",
    "w": 760,
    "band": 1250,
@@ -354,7 +354,7 @@
    "body": 0.4
   },
   {
-   "t": 47.9,
+   "t": 50.561,
    "follow": "canc",
    "w": 900,
    "band": 1250,
@@ -362,7 +362,7 @@
    "body": 0.4
   },
   {
-   "t": 47.95,
+   "t": 50.614,
    "x": 1520,
    "y": 430,
    "w": 760,
@@ -370,14 +370,14 @@
    "cut": true
   },
   {
-   "t": 55.3,
+   "t": 58.372,
    "x": 1540,
    "y": 440,
    "w": 760,
    "band": 1250
   },
   {
-   "t": 59.4,
+   "t": 62.7,
    "x": 1560,
    "y": 450,
    "w": 800,
@@ -393,52 +393,52 @@
    "photo": "cancelo",
    "club": "barca",
    "color": "red",
-   "from": 0.1,
-   "to": 1.3
+   "from": 0.106,
+   "to": 1.372
   },
   {
    "type": "spotlight",
    "id": "canc",
    "from": 0.0,
-   "to": 1.2
+   "to": 1.267
   },
   {
    "type": "flash",
-   "at": 0.15,
+   "at": 0.158,
    "dur": 1.0
   },
   {
    "type": "flash",
-   "at": 2.0,
+   "at": 2.111,
    "dur": 0.9
   },
   {
    "type": "marker",
    "id": "comp",
    "color": "red",
-   "from": 5.8,
-   "to": 12.4
+   "from": 6.122,
+   "to": 13.089
   },
   {
    "type": "chevrons",
    "id": "comp",
    "angle": 10,
-   "from": 6.0,
-   "to": 8.7
+   "from": 6.333,
+   "to": 9.183
   },
   {
    "type": "marker",
    "id": "d22",
    "color": "blue",
-   "from": 9.7,
-   "to": 12.4
+   "from": 10.239,
+   "to": 13.089
   },
   {
    "type": "marker",
    "id": "d21",
    "color": "blue",
-   "from": 10.5,
-   "to": 12.4
+   "from": 11.083,
+   "to": 13.089
   },
   {
    "type": "tag",
@@ -448,62 +448,62 @@
    "photo": "cancelo",
    "club": "barca",
    "color": "red",
-   "from": 13.52,
-   "to": 16.5
+   "from": 14.271,
+   "to": 17.417
   },
   {
    "type": "spotlight",
    "id": "canc",
-   "from": 13.4,
-   "to": 16.5
+   "from": 14.144,
+   "to": 17.417
   },
   {
    "type": "marker",
    "id": "comp",
    "color": "red",
-   "from": 16.6,
-   "to": 26.0
+   "from": 17.522,
+   "to": 27.444
   },
   {
    "type": "marker",
    "id": "canc",
    "color": "red",
-   "from": 16.6,
-   "to": 19.9
+   "from": 17.522,
+   "to": 21.006
   },
   {
    "type": "spotlight",
    "id": "comp",
-   "from": 20.6,
-   "to": 26.0
+   "from": 21.744,
+   "to": 27.444
   },
   {
    "type": "chevrons",
    "id": "comp",
    "angle": 0,
-   "from": 20.7,
-   "to": 24.8
+   "from": 21.85,
+   "to": 26.178
   },
   {
    "type": "marker",
    "id": "d22",
    "color": "blue",
-   "from": 20.7,
-   "to": 26.0
+   "from": 21.85,
+   "to": 27.444
   },
   {
    "type": "marker",
    "id": "canc",
    "color": "red",
-   "from": 26.4,
-   "to": 28.4
+   "from": 27.867,
+   "to": 29.978
   },
   {
    "type": "chevrons",
    "id": "canc",
    "angle": -5,
-   "from": 26.4,
-   "to": 28.6
+   "from": 27.867,
+   "to": 30.189
   },
   {
    "type": "tag",
@@ -513,21 +513,21 @@
    "photo": "cancelo",
    "club": "barca",
    "color": "red",
-   "from": 28.43,
-   "to": 30.0
+   "from": 30.009,
+   "to": 31.667
   },
   {
    "type": "marker",
    "id": "d21",
    "color": "blue",
-   "from": 29.5,
-   "to": 34.1
+   "from": 31.139,
+   "to": 35.994
   },
   {
    "type": "spotlight",
    "id": "d21",
-   "from": 29.5,
-   "to": 33.9
+   "from": 31.139,
+   "to": 35.783
   },
   {
    "type": "zone",
@@ -535,36 +535,36 @@
    "y": 460,
    "rx": 70,
    "ry": 38,
-   "from": 31.6,
-   "to": 34.1
+   "from": 33.356,
+   "to": 35.994
   },
   {
    "type": "marker",
    "id": "canc",
    "color": "red",
-   "from": 34.2,
-   "to": 38.3
+   "from": 36.1,
+   "to": 40.428
   },
   {
    "type": "marker",
    "id": "comp",
    "color": "red",
-   "from": 34.2,
-   "to": 38.3
+   "from": 36.1,
+   "to": 40.428
   },
   {
    "type": "marker",
    "id": "d21",
    "color": "blue",
-   "from": 34.2,
-   "to": 38.3
+   "from": 36.1,
+   "to": 40.428
   },
   {
    "type": "marker",
    "id": "d22",
    "color": "blue",
-   "from": 34.2,
-   "to": 38.3
+   "from": 36.1,
+   "to": 40.428
   },
   {
    "type": "tag",
@@ -574,49 +574,49 @@
    "photo": "cancelo",
    "club": "barca",
    "color": "red",
-   "from": 38.73,
-   "to": 40.3
+   "from": 40.882,
+   "to": 42.539
   },
   {
    "type": "spotlight",
    "id": "canc",
-   "from": 38.4,
-   "to": 44.9
+   "from": 40.533,
+   "to": 47.394
   },
   {
    "type": "chevrons",
    "id": "canc",
    "angle": -10,
-   "from": 40.3,
-   "to": 41.9
+   "from": 42.539,
+   "to": 44.228
   },
   {
    "type": "marker",
    "id": "canc",
    "color": "red",
-   "from": 40.3,
-   "to": 46.3
+   "from": 42.539,
+   "to": 48.872
   },
   {
    "type": "marker",
    "id": "d21",
    "color": "blue",
-   "from": 42.2,
-   "to": 47.9
+   "from": 44.544,
+   "to": 50.561
   },
   {
    "type": "flash",
-   "at": 44.0,
+   "at": 46.444,
    "dur": 1.1
   },
   {
    "type": "flash",
-   "at": 55.85,
+   "at": 58.953,
    "dur": 1.3
   },
   {
    "type": "subscribe",
-   "at": 56.8,
+   "at": 60.1,
    "dur": 2.6
   }
  ]
