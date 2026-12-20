@@ -2,91 +2,73 @@
  {
   "what": "tag CANCELO",
   "sfx": "pop",
-  "at": 0.15,
+  "at": 0.156,
   "mute": true
  },
  {
   "what": "flash",
   "sfx": "flash",
-  "at": 0.57,
+  "at": 0.578,
   "mute": true
  },
  {
   "what": "flash",
   "sfx": "flash",
-  "at": 2.378,
+  "at": 2.489,
   "mute": true
  },
  {
   "what": "cut",
   "sfx": "whoosh_a",
-  "at": 2.95,
+  "at": 3.117,
   "mute": true
  },
  {
   "what": "tag CANCELO",
   "sfx": "pop",
-  "at": 13.57,
+  "at": 14.321,
   "mute": true
  },
  {
   "what": "tag CANCELO",
   "sfx": "pop",
-  "at": 28.48,
-  "mute": true
- },
- {
-  "what": "camera cut",
-  "sfx": "whoosh_b",
-  "at": 34.15,
-  "mute": true
- },
- {
-  "what": "camera cut",
-  "sfx": "whoosh_a",
-  "at": 38.35,
+  "at": 30.059,
   "mute": true
  },
  {
   "what": "tag CANCELO",
   "sfx": "pop",
-  "at": 38.78,
+  "at": 40.932,
   "mute": true
  },
  {
   "what": "flash",
   "sfx": "flash",
-  "at": 44.462,
-  "mute": true
- },
- {
-  "what": "camera cut",
-  "sfx": "whoosh_b",
-  "at": 47.95,
+  "at": 46.906,
   "mute": true
  },
  {
   "what": "flash",
   "sfx": "flash",
-  "at": 56.396,
+  "at": 59.499,
   "mute": true
  },
  {
   "what": "click Subscribe",
   "sfx": "click",
-  "at": 57.75,
+  "at": 61.05,
   "mute": true
  },
  {
   "what": "click bell",
   "sfx": "click",
-  "at": 58.4,
+  "at": 61.7,
   "mute": true
  },
  {
   "what": "bell",
   "sfx": "bell",
-  "at": 58.44,
+  "at": 61.74,
   "mute": true
  }
 ]
