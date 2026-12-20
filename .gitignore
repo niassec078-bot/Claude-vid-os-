@@ -5,3 +5,4 @@ episodes/*/at/
 episodes/*/preview_*.png
 episodes/*/render.mp4
 episodes/*/render.log
+episodes/*/interp.log
