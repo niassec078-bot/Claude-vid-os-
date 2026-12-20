@@ -574,7 +574,7 @@ S(c("so", 2) - 0.25, "bed", "night", 40, F(grannyN, { d: 3.2, d1: 2.8, yaw: 0.35
   bedHug(1, 1); grannyN.face({ eyes: "closed", mouth: "smile", tears: 0.5 }); grannyN.tag = { n: GRAN_N - 1, red: true, up: 1.4, size: 1.6 };
 });
 // ===== P3 =====
-S(c("next") - 0.15, "house", "morning", 46, KS(8.4, 7.6, 5.6, 3.4, 3.2, 1.6), (lt) => {
+S(c("next") - 0.15, "house", "morning", 46, KS(6.8, 6.2, 5.4, 3.4, 3.2, 1.6), (lt) => {
   put(granny, "house", GX, 0, GZ, KR); idle(granny, lt); granny.face({ eyes: "open", mouth: "smile" });
   const u = seg(lt, 0, 1.7), D = lerp(6.5, 1.5, u); put(leo, "house", GX + Math.sin(KR) * D, 0, GZ + Math.cos(KR) * D, KR + Math.PI, 0.8); walk(leo, lt, 1.6);
   leo.face({ eyes: "sad", mouth: "open", tears: 0.3 }); leo.tag = { n: LEO_N };
