@@ -1,0 +1,776 @@
+{
+ "source": "src/source.mp4",
+ "interp": [
+  {
+   "file": "i_0.mkv",
+   "start": 0.0
+  },
+  {
+   "file": "i_2.mkv",
+   "start": 2.0
+  },
+  {
+   "file": "i_4.mkv",
+   "start": 4.0
+  },
+  {
+   "file": "i_6.mkv",
+   "start": 6.0
+  }
+ ],
+ "tracks": "tracks.json",
+ "handle": "@FOOTBALL7.63",
+ "voice": "voice.wav",
+ "words_file": "words.json",
+ "final_name": "FOOTBALL7.63_ep01_tzolis_man_united.mp4",
+ "mask_rects": [
+  [
+   5,
+   5,
+   40,
+   35
+  ],
+  [
+   90,
+   52,
+   482,
+   150
+  ],
+  [
+   1605,
+   48,
+   1835,
+   112
+  ],
+  [
+   1648,
+   948,
+   1842,
+   1012
+  ]
+ ],
+ "tag_max": 1.3,
+ "edl": [
+  {
+   "from": 5.9,
+   "to": 7.3,
+   "speed": 0.4
+  },
+  {
+   "freeze": 1.1
+  },
+  {
+   "from": 0.0,
+   "to": 2.0,
+   "speed": 0.45
+  },
+  {
+   "freeze": 0.8
+  },
+  {
+   "from": 2.0,
+   "to": 3.4,
+   "speed": 0.4
+  },
+  {
+   "freeze": 0.6
+  },
+  {
+   "from": 3.4,
+   "to": 4.6,
+   "speed": 0.35
+  },
+  {
+   "freeze": 1.4
+  },
+  {
+   "from": 4.6,
+   "to": 5.6,
+   "speed": 0.3
+  },
+  {
+   "freeze": 1.0
+  },
+  {
+   "from": 5.6,
+   "to": 6.0,
+   "speed": 0.3
+  },
+  {
+   "freeze": 2.0
+  },
+  {
+   "from": 6.0,
+   "to": 6.2,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.0
+  },
+  {
+   "from": 6.2,
+   "to": 6.28,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.3
+  },
+  {
+   "from": 6.28,
+   "to": 6.32,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.1
+  },
+  {
+   "from": 5.8,
+   "to": 6.36,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.4
+  },
+  {
+   "from": 6.36,
+   "to": 6.4,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.3
+  },
+  {
+   "from": 5.9,
+   "to": 6.4,
+   "speed": 0.2
+  },
+  {
+   "freeze": 2.0
+  },
+  {
+   "from": 6.3,
+   "to": 6.4,
+   "speed": 0.25
+  },
+  {
+   "freeze": 1.3
+  },
+  {
+   "from": 6.4,
+   "to": 6.42,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.2
+  },
+  {
+   "from": 6.05,
+   "to": 6.43,
+   "speed": 0.17
+  },
+  {
+   "from": 6.43,
+   "to": 6.5,
+   "speed": 0.2
+  },
+  {
+   "freeze": 0.9
+  },
+  {
+   "from": 6.5,
+   "to": 6.95,
+   "speed": 0.25
+  },
+  {
+   "freeze": 2.6
+  },
+  {
+   "from": 6.95,
+   "to": 7.15,
+   "speed": 0.2
+  },
+  {
+   "freeze": 2.6
+  },
+  {
+   "from": 7.15,
+   "to": 7.75,
+   "speed": 0.3
+  },
+  {
+   "freeze": 1.7
+  }
+ ],
+ "camera": [
+  {
+   "t": 0.0,
+   "follow": "tzolis",
+   "w": 600,
+   "band": 1300,
+   "body": 0.55
+  },
+  {
+   "t": 1.5,
+   "follow": "tzolis",
+   "w": 660,
+   "band": 1300,
+   "body": 0.55
+  },
+  {
+   "t": 2.7,
+   "x": 1420,
+   "y": 540,
+   "w": 800,
+   "band": 1300
+  },
+  {
+   "t": 4.59,
+   "x": 1420,
+   "y": 540,
+   "w": 800,
+   "band": 1300
+  },
+  {
+   "t": 4.6,
+   "x": 820,
+   "y": 560,
+   "w": 930,
+   "band": 1250,
+   "cut": true
+  },
+  {
+   "t": 9.0,
+   "x": 900,
+   "y": 540,
+   "w": 930,
+   "band": 1250
+  },
+  {
+   "t": 10.2,
+   "follow": "p37",
+   "w": 720,
+   "band": 1300,
+   "body": 0.9,
+   "dx": 40
+  },
+  {
+   "t": 13.3,
+   "follow": "p37",
+   "w": 720,
+   "band": 1300,
+   "body": 0.9,
+   "dx": 40
+  },
+  {
+   "t": 14.3,
+   "x": 880,
+   "y": 470,
+   "w": 760,
+   "band": 1300
+  },
+  {
+   "t": 17.4,
+   "x": 880,
+   "y": 470,
+   "w": 760,
+   "band": 1300
+  },
+  {
+   "t": 18.9,
+   "follow": "tzolis",
+   "w": 620,
+   "band": 1300,
+   "body": 0.7,
+   "dx": 40
+  },
+  {
+   "t": 23.0,
+   "follow": "tzolis",
+   "w": 640,
+   "band": 1300,
+   "body": 0.7,
+   "dx": 60
+  },
+  {
+   "t": 24.2,
+   "follow": "havertz",
+   "w": 640,
+   "band": 1300,
+   "body": 0.5
+  },
+  {
+   "t": 26.4,
+   "follow": "havertz",
+   "w": 640,
+   "band": 1300,
+   "body": 0.5
+  },
+  {
+   "t": 27.3,
+   "x": 1180,
+   "y": 620,
+   "w": 680,
+   "band": 1300
+  },
+  {
+   "t": 29.2,
+   "x": 1180,
+   "y": 620,
+   "w": 680,
+   "band": 1300
+  },
+  {
+   "t": 30.0,
+   "follow": "madueke",
+   "w": 640,
+   "band": 1300,
+   "body": 0.45
+  },
+  {
+   "t": 34.11,
+   "follow": "madueke",
+   "w": 640,
+   "band": 1300,
+   "body": 0.45
+  },
+  {
+   "t": 34.12,
+   "follow": "tzolis",
+   "w": 560,
+   "band": 1300,
+   "body": 1.05,
+   "dx": 10,
+   "cut": true
+  },
+  {
+   "t": 39.3,
+   "follow": "tzolis",
+   "w": 560,
+   "band": 1300,
+   "body": 1.05,
+   "dx": 10
+  },
+  {
+   "t": 39.9,
+   "follow": "tzolis",
+   "w": 500,
+   "band": 1300,
+   "body": 0.6
+  },
+  {
+   "t": 41.21,
+   "follow": "tzolis",
+   "w": 500,
+   "band": 1300,
+   "body": 0.6
+  },
+  {
+   "t": 41.22,
+   "follow": "tzolis",
+   "w": 560,
+   "band": 1300,
+   "body": 0.55,
+   "dx": 20,
+   "cut": true
+  },
+  {
+   "t": 45.71,
+   "follow": "tzolis",
+   "w": 560,
+   "band": 1300,
+   "body": 0.55,
+   "dx": 20
+  },
+  {
+   "t": 45.72,
+   "x": 1000,
+   "y": 520,
+   "w": 900,
+   "band": 1250,
+   "cut": true
+  },
+  {
+   "t": 47.3,
+   "x": 1000,
+   "y": 520,
+   "w": 900,
+   "band": 1250
+  },
+  {
+   "t": 47.9,
+   "follow": "tzolis",
+   "w": 480,
+   "band": 1300,
+   "body": 0.6
+  },
+  {
+   "t": 49.69,
+   "follow": "tzolis",
+   "w": 480,
+   "band": 1300,
+   "body": 0.6
+  },
+  {
+   "t": 49.7,
+   "follow": "tzolis",
+   "w": 580,
+   "band": 1300,
+   "body": 0.6,
+   "dx": 30,
+   "cut": true
+  },
+  {
+   "t": 53.1,
+   "follow": "tzolis",
+   "w": 640,
+   "band": 1300,
+   "body": 0.6,
+   "dx": 120
+  },
+  {
+   "t": 55.0,
+   "x": 1260,
+   "y": 525,
+   "w": 780,
+   "band": 1300
+  },
+  {
+   "t": 57.5,
+   "x": 1260,
+   "y": 525,
+   "w": 780,
+   "band": 1300
+  },
+  {
+   "t": 58.6,
+   "x": 1370,
+   "y": 530,
+   "w": 660,
+   "band": 1300
+  },
+  {
+   "t": 61.2,
+   "x": 1370,
+   "y": 530,
+   "w": 660,
+   "band": 1300
+  },
+  {
+   "t": 62.5,
+   "x": 1420,
+   "y": 540,
+   "w": 720,
+   "band": 1300
+  },
+  {
+   "t": 65.0,
+   "x": 1420,
+   "y": 540,
+   "w": 720,
+   "band": 1300
+  }
+ ],
+ "fx": [
+  {
+   "type": "tag",
+   "id": "tzolis",
+   "name": "TZOLIS",
+   "pos": "LW",
+   "photo": "tzolis",
+   "club": "arsenal",
+   "color": "red",
+   "from": 0.8,
+   "to": 1.95
+  },
+  {
+   "type": "spotlight",
+   "id": "tzolis",
+   "from": 0.0,
+   "to": 1.95
+  },
+  {
+   "type": "flash",
+   "at": 1.05,
+   "dur": 1.0
+  },
+  {
+   "type": "flash",
+   "at": 2.85,
+   "dur": 1.2
+  },
+  {
+   "type": "marker",
+   "id": "p37",
+   "color": "blue",
+   "from": 10.1,
+   "to": 13.3
+  },
+  {
+   "type": "marker",
+   "id": "p3",
+   "color": "blue",
+   "from": 10.1,
+   "to": 13.3
+  },
+  {
+   "type": "zone",
+   "x": 1000,
+   "y": 450,
+   "rx": 150,
+   "ry": 60,
+   "from": 10.4,
+   "to": 13.3
+  },
+  {
+   "type": "tag",
+   "id": "tzolis",
+   "name": "TZOLIS",
+   "pos": "LW",
+   "photo": "tzolis",
+   "club": "arsenal",
+   "color": "red",
+   "from": 19.83,
+   "to": 23.0
+  },
+  {
+   "type": "spotlight",
+   "id": "tzolis",
+   "from": 19.8,
+   "to": 23.0
+  },
+  {
+   "type": "chevrons",
+   "id": "tzolis",
+   "angle": 10,
+   "from": 20.6,
+   "to": 22.9
+  },
+  {
+   "type": "marker",
+   "id": "chaser",
+   "color": "blue",
+   "from": 19.9,
+   "to": 23.0
+  },
+  {
+   "type": "marker",
+   "id": "tzolis",
+   "color": "red",
+   "from": 23.2,
+   "to": 29.2
+  },
+  {
+   "type": "tag",
+   "id": "havertz",
+   "name": "HAVERTZ",
+   "pos": "ST",
+   "club": "arsenal",
+   "color": "red",
+   "from": 24.37,
+   "to": 27.2
+  },
+  {
+   "type": "spotlight",
+   "id": "havertz",
+   "from": 24.3,
+   "to": 29.2,
+   "rx": 380,
+   "ry": 470
+  },
+  {
+   "type": "chevrons",
+   "id": "havertz",
+   "angle": 0,
+   "from": 25.3,
+   "to": 26.9
+  },
+  {
+   "type": "marker",
+   "id": "havertz",
+   "color": "red",
+   "from": 27.3,
+   "to": 29.2
+  },
+  {
+   "type": "marker",
+   "id": "shaw",
+   "color": "blue",
+   "from": 27.3,
+   "to": 29.2
+  },
+  {
+   "type": "marker",
+   "id": "dalot",
+   "color": "blue",
+   "from": 27.3,
+   "to": 29.2
+  },
+  {
+   "type": "zone",
+   "x": 1170,
+   "y": 640,
+   "rx": 130,
+   "ry": 55,
+   "from": 27.6,
+   "to": 29.2
+  },
+  {
+   "type": "tag",
+   "id": "madueke",
+   "name": "MADUEKE",
+   "pos": "RW",
+   "club": "arsenal",
+   "color": "red",
+   "from": 29.97,
+   "to": 34.0
+  },
+  {
+   "type": "spotlight",
+   "id": "madueke",
+   "from": 29.9,
+   "to": 34.0
+  },
+  {
+   "type": "marker",
+   "id": "tzolis",
+   "color": "red",
+   "from": 34.3,
+   "to": 39.3
+  },
+  {
+   "type": "marker",
+   "id": "chaser",
+   "color": "blue",
+   "from": 34.3,
+   "to": 39.3
+  },
+  {
+   "type": "tag",
+   "id": "odegaard",
+   "name": "ØDEGAARD",
+   "pos": "CAM",
+   "club": "arsenal",
+   "color": "red",
+   "from": 36.9,
+   "to": 39.3
+  },
+  {
+   "type": "spotlight",
+   "id": "odegaard",
+   "from": 36.9,
+   "to": 39.3
+  },
+  {
+   "type": "tag",
+   "id": "tzolis",
+   "name": "TZOLIS",
+   "pos": "LW",
+   "photo": "tzolis",
+   "club": "arsenal",
+   "color": "red",
+   "from": 39.83,
+   "to": 41.15
+  },
+  {
+   "type": "spotlight",
+   "id": "tzolis",
+   "from": 39.7,
+   "to": 41.15
+  },
+  {
+   "type": "marker",
+   "id": "tzolis",
+   "color": "red",
+   "from": 41.35,
+   "to": 47.3
+  },
+  {
+   "type": "marker",
+   "id": "chaser",
+   "color": "blue",
+   "from": 41.35,
+   "to": 45.65
+  },
+  {
+   "type": "spotlight",
+   "id": "tzolis",
+   "from": 41.4,
+   "to": 45.65,
+   "rx": 420,
+   "ry": 500
+  },
+  {
+   "type": "chevrons",
+   "id": "tzolis",
+   "angle": 0,
+   "from": 45.9,
+   "to": 47.3,
+   "off": 90
+  },
+  {
+   "type": "tag",
+   "id": "tzolis",
+   "name": "TZOLIS",
+   "pos": "LW",
+   "photo": "tzolis",
+   "club": "arsenal",
+   "color": "red",
+   "from": 47.57,
+   "to": 49.6
+  },
+  {
+   "type": "spotlight",
+   "id": "tzolis",
+   "from": 47.5,
+   "to": 49.6
+  },
+  {
+   "type": "marker",
+   "id": "tzolis",
+   "color": "red",
+   "from": 49.85,
+   "to": 52.3
+  },
+  {
+   "type": "flash",
+   "at": 51.6,
+   "dur": 1.0
+  },
+  {
+   "type": "tag",
+   "id": "lammens",
+   "name": "LAMMENS",
+   "pos": "GK",
+   "color": "pink",
+   "from": 57.79,
+   "to": 61.0
+  },
+  {
+   "type": "spotlight",
+   "id": "lammens",
+   "from": 57.7,
+   "to": 61.0
+  },
+  {
+   "type": "flash",
+   "at": 61.2,
+   "dur": 1.3
+  },
+  {
+   "type": "subscribe",
+   "at": 62.28,
+   "dur": 2.6
+  }
+ ],
+ "mask_moving": [
+  {
+   "x0": 420,
+   "y0": 876,
+   "w": 262,
+   "h": 54,
+   "vx": 77.4,
+   "vy": 0
+  }
+ ],
+ "safe_top": 150
+}

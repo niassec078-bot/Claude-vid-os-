@@ -1,0 +1,102 @@
+[
+ {
+  "what": "tag TZOLIS",
+  "sfx": "pop",
+  "at": 0.85
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 1.47
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 3.354
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_a",
+  "at": 4.6
+ },
+ {
+  "what": "tag TZOLIS",
+  "sfx": "pop",
+  "at": 19.88
+ },
+ {
+  "what": "tag HAVERTZ",
+  "sfx": "pop",
+  "at": 24.42
+ },
+ {
+  "what": "tag MADUEKE",
+  "sfx": "pop",
+  "at": 30.02
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_b",
+  "at": 34.133
+ },
+ {
+  "what": "tag ØDEGAARD",
+  "sfx": "pop",
+  "at": 36.95
+ },
+ {
+  "what": "tag TZOLIS",
+  "sfx": "pop",
+  "at": 39.88
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_a",
+  "at": 41.233
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_b",
+  "at": 45.733
+ },
+ {
+  "what": "tag TZOLIS",
+  "sfx": "pop",
+  "at": 47.62
+ },
+ {
+  "what": "cut",
+  "sfx": "whoosh_a",
+  "at": 49.717
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 52.02
+ },
+ {
+  "what": "tag LAMMENS",
+  "sfx": "pop",
+  "at": 57.84
+ },
+ {
+  "what": "flash",
+  "sfx": "flash",
+  "at": 61.746
+ },
+ {
+  "what": "click Subscribe",
+  "sfx": "click",
+  "at": 63.23
+ },
+ {
+  "what": "click bell",
+  "sfx": "click",
+  "at": 63.88
+ },
+ {
+  "what": "bell",
+  "sfx": "bell",
+  "at": 63.92
+ }
+]
