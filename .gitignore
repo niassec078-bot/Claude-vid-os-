@@ -1,3 +1,5 @@
 videos/*/snaps/
 videos/*/cover/frame/
 videos/*/renders/*.tmp*
+videos/*/renders/.*-transaction-*/
+videos/*/renders/work-*/
