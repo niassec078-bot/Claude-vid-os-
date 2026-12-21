@@ -1215,5 +1215,18 @@
         "attribution": "inputs-changed"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "88830ae0-5abc-4e50-9e6c-53010cd4783f",
+      "completedAt": 1797831434605,
+      "output": "/home/user/Claude-vid-os-/videos/hug-bank/renders/hug-bank.mp4",
+      "status": "completed",
+      "revision": "89996bdf-b29d-4228-9555-8467934e5b2a"
+    },
+    "retainedRevisions": [
+      "89996bdf-b29d-4228-9555-8467934e5b2a"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
