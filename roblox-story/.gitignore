@@ -1,0 +1,8 @@
+node_modules/
+snaps/
+snapshots/
+cover/frame/
+cover/*/snap/
+renders/work-*
+renders/.*
+__pycache__/
