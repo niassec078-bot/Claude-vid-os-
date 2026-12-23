@@ -6,3 +6,4 @@ cover/*/snap/
 renders/work-*
 renders/.*
 __pycache__/
+.hyperframes/

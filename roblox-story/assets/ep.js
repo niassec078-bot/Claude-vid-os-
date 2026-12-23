@@ -506,7 +506,7 @@ S(c("whole") - 0.2, "street", "day", 40, F(giver, { d: 4.2, d1: 3.6, yaw: 0.35, 
   return [{ who: giver, text: "MY HAIR?!", at: 0.25, size: 56 }];
 });
 // 2 — two funny examples
-S(c("boy") - 0.2, "house", "day", 54, C("house", [1.6, 5.8, 10.6], [9.9, 4.1, 5.0], [2.6, 5.6, 9.8], [9.9, 4.1, 5.0]), (lt) => {
+S(c("boy") - 0.2, "house", "day", 54, C("house", [2.7, 5.6, 9.8], [9.9, 4.1, 5.0], [3.2, 5.5, 9.3], [9.9, 4.1, 5.0]), (lt) => {
   put(trader, "house", 9.9, 0, 5.6, -0.9 + Math.sin(lt * 3) * 0.1, 0.8); trader.root.position.y = Math.abs(Math.sin(lt * 8)) * 0.35; trader.face({ eyes: "sparkle", mouth: "laugh" });
   trader.arms[0].rotation.set(-2.7, 0, -0.35); trader.arms[1].rotation.set(-2.7, 0, 0.35); REF.console.visible = true; REF.console.position.set(9.9, 4.95 + trader.root.position.y, 5.6); REF.console.scale.setScalar(0.85); REF.console.rotation.y = trader.root.rotation.y;
   holo(trader, "-10 YEARS", { at: () => headC(trader), dy: -2.6, dx: -0.4, dz: 1, w: 3.0, col: "#ff7a5a", k: seg(lt, 0.35, 0.2) });
@@ -599,7 +599,7 @@ S(c("don't") - 0.12, "yard", "day", 44, C("yard", [-2.6, 4.0, 7.4], [-0.6, 3.4, 
 S(c("heard") - 0.2, "yard", "day", 36, F(noah, { d: 3.5, d1: 2.9, yaw: -0.12, dy: 0.08 }), (lt) => {
   old("yard", 0.5, -6.6, -0.2, lt, { cane: false }); const k = lt > 0.35; noah.face({ eyes: k ? "sad" : "open", mouth: k ? "wobble" : "smile", brows: k ? "sad" : "up", tears: seg(lt, 0.5, 0.7) * 0.45 });
 });
-S(c("put") - 0.15, "yard", "day", 50, C("yard", [3.6, 5.6, 5.0], [1.5, 3.0, -5.4], [3.4, 4.8, 4.0], [1.6, 2.5, -5.2]), (lt) => {
+S(c("put") - 0.15, "yard", "day", 50, C("yard", [3.6, 5.6, 5.0], [1.5, 3.2, -5.4], [3.4, 5.3, 4.4], [1.6, 3.2, -5.2]), (lt) => {
   old("yard", 0.0, -6.8, 0.1, lt, { a: 0.3 }); noah.face({ eyes: "sad", mouth: "frown", brows: "sad", look: [0, 0.8] }); noah.arms[1].rotation.set(-0.6, 0, 0.1); const k = eout(seg(lt, 0.0, 0.5)); REF.sign.visible = true; REF.sign.position.set(2.75, lerp(1.6, 0.12, k), -4.3); REF.sign.rotation.set(lerp(-0.3, -PI / 2 + 0.12, k), 0.15, 0.12 * k);
 });
 S(c("walked") - 0.18, "street", "sunset", 46, C("street", [-8.6, 4.8, 8.2], [0.4, 3.6, 1.0], [-9.4, 5.6, 9.2], [1.2, 3.6, 1.0]), (lt) => {
@@ -629,8 +629,8 @@ S(c("one", 4) - 0.1, "bed", "night", 36, handCam([0.9, 3.4, 8.6], [0.8, 3.2, 8.0
 S(c("slid") - 0.1, "bed", "night", 46, C("bed", [-2.0, 6.6, -0.6], [-2.9, 2.6, -5.9], [-2.2, 6.2, -1.0], [-2.9, 2.6, -5.9]), (lt) => {
   inBed(); emma.face({ eyes: "wide", mouth: "o", brows: "up", look: [0.7, 0.4] }); atBed(noah); flow(noah, 0, emma, 1, lt + 3, 0.8, { up: 0.5, L: 34 }); holo(emma, lt > 0.55 ? "+1 DAY" : "0 DAYS", { dy: 0.8, dx: 0.1, w: 1.9, col: lt > 0.55 ? GOLD : "#ff5a4a" });
 });
-S(c("then") - 0.1, "bed", "night", 48, C("bed", [3.8, 5.6, 5.0], [0.3, 3.0, -3.6], [3.6, 4.6, 3.8], [0.5, 1.9, -3.0]), (lt) => {
-  inBed(); atBed(noah); noah.neck.rotation.x = 0.3; noah.face({ eyes: "closed", mouth: "flat" }); const k = seg(lt, 0.55, 0.75); REF.paper.visible = true; REF.paper.position.set(0.9 + Math.sin(k * 7) * 0.45, lerp(2.0, 0.07, k), -2.3 + k * 1.4); REF.paper.rotation.set(-PI / 2 + (1 - k) * 0.9 * Math.cos(k * 9), 0, 0.2 + (1 - k) * 0.7); REF.paper.scale.setScalar(1); Q.L = () => ({ p: V(499.2, 3.8, -5), k: 30 });
+S(c("then") - 0.1, "bed", "night", 48, C("bed", [3.8, 5.6, 5.0], [0.3, 3.0, -3.6], [3.4, 5.7, 3.7], [0.5, 1.7, -2.8]), (lt) => {
+  inBed(); atBed(noah); noah.neck.rotation.x = 0.3; noah.face({ eyes: "closed", mouth: "flat" }); const k = seg(lt, 0.55, 0.75); REF.paper.visible = true; REF.paper.position.set(0.9 + Math.sin(k * 7) * 0.45, lerp(2.0, 0.07, k), -1.5 - k * 0.15); REF.paper.rotation.set(-PI / 2 + (1 - k) * 0.9 * Math.cos(k * 9), 0, 0.2 + (1 - k) * 0.7); REF.paper.scale.setScalar(1); Q.L = () => ({ p: V(499.2, 3.8, -5), k: 30 });
 });
 S(c("baby") - 0.12, "bed", "night", 40, C("bed", [1.0, 7.2, 3.2], [1.0, 4.0, -1.5], [1.0, 6.9, 2.5], [1.0, 3.95, -1.5]), (lt) => {
   put(emma, "bed", 1.0, 0, -0.6, PI, 0.78); REF.paper.visible = true; REF.paper.position.set(1.0, 3.62, -1.75); REF.paper.rotation.set(-0.72, 0, Math.sin(lt * 3) * 0.02); REF.paper.scale.setScalar(1.25); emma.root.position.z = 1.0 + 3; Q.L = () => ({ p: V(501.4, 6.2, 0.6), k: 16 });
