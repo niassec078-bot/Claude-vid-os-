@@ -3,5 +3,5 @@
 DUR=$(python3 -c "import json;print(json.load(open('tools/timing.json'))['DUR'])")
 FADE=$(python3 -c "print(round($DUR-1.5,2))")
 ffmpeg -v error -y -i vo/vo.wav -i assets/audio/piano.wav -filter_complex \
- "[0]adelay=150|150,apad=pad_dur=1[v];[1]volume=0.16,afade=t=out:st=$FADE:d=1.5[m];[v][m]amix=inputs=2:duration=first:normalize=0,atrim=0:$DUR,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100" \
+ "[0]adelay=150|150,apad=pad_dur=1[v];[1]volume=0.16,afade=t=out:st=$FADE:d=1.5[m];[v][m]amix=inputs=2:duration=first:normalize=0,atrim=0:$DUR,loudnorm=I=-14:TP=-1.5:LRA=11,volume=1.5dB,alimiter=limit=0.84:level=false,aresample=44100" \
  assets/audio/mix.wav && echo "mix ok ($DUR s)"
