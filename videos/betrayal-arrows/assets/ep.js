@@ -641,11 +641,11 @@ S(ph("and put it") - 0.06, "bath", "night", 54, B(leo, { d: 6.0, d1: 5.2, yaw: 0
   const u = eio(seg(lt, 0.15, d * 0.45)), a = show(leo, "zoe"); a.position.copy(a.userData.p).add(V((1 - u) * -0.6, (1 - u) * 0.8, -(1 - u) * 1.8)); glowAt(leo, "zoe", 14 + 26 * Math.exp(-Math.abs(lt - 0.15 - d * 0.45) * 5));
   leo.neck.rotation.x = 0.3 * u; leo.face({ eyes: "closed", mouth: "wobble", brows: "sad" }); arms(leo, -0.5);
 });
-S(ph("so mia would") - 0.06, "bed", "night", 42, (u) => ({ pos: V(498.7, 7.8, 7.0).lerp(V(498.5, 7.5, 5.6), u), look: V(497.9, REF.mattress + 1.7, -4.6) }), (lt) => {
+S(ph("so mia would") - 0.06, "bed", "night", 42, (u) => ({ pos: V(499.4, 10.6, 6.8).lerp(V(499.2, 10.1, 5.8), u), look: V(498.3, REF.mattress + 1.2, -4.4) }), (lt) => {
   lie(mia, "bed", MS); mia.root.position.y = REF.mattress + 0.45; mia.root.position.z = -2.9; mia.face({ eyes: "closed", mouth: "smile", blush: true });
   put(leoCoat, "bed", -0.3, 0, -4.6, -PI / 2 + 0.75, LS); leoCoat.neck.rotation.x = 0.3; leoCoat.face({ eyes: "happy", mouth: "smile", tears: 0.4 }); idle(leoCoat, lt, 0.5);
 });
-S(ph("but the biggest") - 0.08, "bath", "night", 54, B(leo, { d: 6.6, d1: 5.0, yaw: -0.16, yaw1: -0.06, dy: 0.9, ly: 0.1 }), (lt) => {
+S(ph("but the biggest") - 0.08, "bath", "night", 54, B(leo, { d: 5.7, d1: 4.6, yaw: 0.1, yaw1: 0.02, dy: 0.9, ly: 0.1 }), (lt) => {
   put(leo, "bath", -1.0, 0, -6.0, PI, LS); idle(leo, lt, 0.4); backFull(lt, false); arms(leo, -0.5); leo.extras.mia.scale.multiplyScalar(1 + 0.06 * pulse(lt)); glowAt(leo, "mia", 26 + 22 * pulse(lt)); leo.face({ eyes: "sad", mouth: "frown" });
 });
 S(ph("was still glowing") - 0.05, "bath", "night", 38, F(mia, { d: 3.2, d1: 2.7, yaw: 0.05, dy: 0.05 }), (lt) => {
