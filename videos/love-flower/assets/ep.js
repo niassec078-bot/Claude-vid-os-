@@ -187,6 +187,7 @@ async function buildSets() {
       const t = new THREE.Group(); t.position.set(tx, 0, -1.6); S.add(t);
       const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.5, 4, 10), sm("#7a5233")); tr.position.y = 2; tr.castShadow = true; t.add(tr);
       for (let k = 0; k < 4; k++) { const b = new THREE.Mesh(new THREE.IcosahedronGeometry(1.6 + (k % 2) * 0.4, 1), sm(["#4caf50", "#43a047", "#66bb6a"][k % 3], { flatShading: true })); b.position.set(Math.sin(k * 2.1) * 1.2, 4.6 + (k % 2) * 1.2, Math.cos(k * 2.1) * 1.2); b.castShadow = true; t.add(b); }
+      if (i === 2) continue; // no street lamp in front of the walk to the bus stop
       const lp = new THREE.Group(); lp.position.set(tx + 7, 0, 3.6); S.add(lp);
       const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.16, 7, 10), sm("#2f3438", { metalness: 0.5 })); pole.position.y = 3.5; lp.add(pole);
       const hd = rbm(0.9, 0.5, 0.9, sm("#2f3438"), 0.1); hd.position.y = 7.1; lp.add(hd);
@@ -307,7 +308,7 @@ async function buildSets() {
     const hFloor = new THREE.MeshStandardMaterial({ map: planks("#b98250", "#9c6a3a", [5, 2]), roughness: 0.45 });
     const hWall = new THREE.MeshStandardMaterial({ map: paint("#e9dcc6", [1, 1]), roughness: 0.85 });
     const hLow = new THREE.MeshStandardMaterial({ map: paint("#ffffff", [1, 1]), roughness: 0.7 });
-    room(S, { cx: 0, cz: 5.6, w: 24, d: 10, h: 12, floor: hFloor, wall: hWall, low: hLow, lowH: 3.6, trim: "#ffffff",
+    room(S, { cx: 0, cz: 5.65, w: 24, d: 10, h: 12, floor: hFloor, wall: hWall, low: hLow, lowH: 3.6, trim: "#ffffff",
       openings: [{ wall: "N", at: 0, w: 3.6, h: 8, y0: 0, kind: "gap" }, { wall: "N", at: -8, w: 3.8, h: 8, y0: 0, kind: "door", color: "#f7c6d9" }, { wall: "W", at: 5.6, w: 3.8, h: 8, y0: 0, kind: "door" }, { wall: "S", at: 6, w: 4, h: 4.4, y0: 4, kind: "window", curtains: "#e8d3b0" }] });
     const VG = new THREE.Group(); VG.position.x = -1.5; S.add(VG);
     const vz = -10 + 1.35, vw = 6.4, vh = 3.6;
@@ -692,7 +693,7 @@ S(c("never") - 0.55, "bed", "morning", 42, (u) => ({ pos: V(lerp(499.8, 499.4, u
 });
 // ===== THE NEXT MORNING =====
 const brk = (lt) => { sitOn(rubyOld, REF.chairMom, 0); sitOn(samOld, REF.chairLily, PI); for (const q of [rubyOld, samOld]) { idle(q, lt, 0.6); q.hips.position.y = 2; arm(q, 0, -0.95); arm(q, 1, -0.95); } samOld.extras.hat.visible = true; grow(rubyOld, "blue", 1, lt); };
-S(c("next") - 0.15, "house", "morning", 60, C("house", [-14.0, 6.9, -0.8], [0, 4.7, 0], [-13.2, 6.7, -0.7], [0, 4.7, 0]), (lt) => { brk(lt); rubyOld.face({ eyes: "open", mouth: "flat" }); samOld.face({ eyes: "happy", mouth: "smile" }); });
+S(c("next") - 0.15, "house", "morning", 74, C("house", [-14.0, 6.9, -0.8], [0, 4.7, 0], [-13.2, 6.7, -0.7], [0, 4.7, 0]), (lt) => { brk(lt); rubyOld.face({ eyes: "open", mouth: "flat" }); samOld.face({ eyes: "happy", mouth: "smile" }); });
 S(c("looked") - 0.1, "house", "morning", 40, FF(rubyOld, { yaw: 0.15, yaw1: 0 }), (lt) => { brk(lt); const k = lt > 0.8; rubyOld.face({ eyes: "open", mouth: k ? "smile" : "flat", brows: k ? "none" : "up" }); rubyOld.neck.rotation.z = k ? 0.08 : 0; samOld.face({ eyes: "happy", mouth: "smile" }); });
 S(c("i'm") - 0.1, "house", "morning", 42, FF(rubyOld, { d: 4.6, d1: 4.3, yaw: -0.2 }), (lt) => { brk(lt); talk(rubyOld, lt, { eyes: "open", mouth: "smile", brows: "sad" }); return [{ who: rubyOld, text: "I'm sorry, sir. Do I know you?", at: 0.08, size: 42, dy: -2.6 }]; });
 S(c("sam's") - 0.75, "house", "morning", 38, F(samOld, { d: 4.8, d1: 4.1, yaw: 0.1, ly: 0.55 }), (lt) => { brk(lt); const k = seg(lt, 0.7, 0.9); samOld.face({ eyes: "sad", mouth: k > 0.3 ? "wobble" : "flat", brows: "sad", tears: k }); rubyOld.face({ eyes: "open", mouth: "smile" }); });
