@@ -3,3 +3,6 @@ snaps/
 cover/frame/
 vo/parts.txt
 renders/.hf-segments/
+renders/work-*/
+renders/.*/
+list/
