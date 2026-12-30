@@ -1,0 +1,1 @@
+{"name":"ghost-army","private":true,"type":"module","scripts":{"render":"npx --yes hyperframes@0.8.181 render"}}

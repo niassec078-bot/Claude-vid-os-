@@ -1,0 +1,4 @@
+node_modules/
+renders/*
+!renders/ghost-army.mp4
+__pycache__/
