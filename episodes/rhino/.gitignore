@@ -1,0 +1,5 @@
+node_modules/
+renders/*
+!renders/rhino.mp4
+__pycache__/
+.hyperframes/
